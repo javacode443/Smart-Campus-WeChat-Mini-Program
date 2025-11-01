@@ -1,0 +1,79 @@
+<view class="detail-container">
+<view class="content"   bind:tap="authTap">
+
+
+
+
+
+
+
+
+<view class="detail-box">
+
+
+<view class="detail-item-box" >
+<view class="detail-item-label">学号：</view>
+<view class="detail-item-text">{{detailList.xuehao}}</view>
+</view>
+<view class="detail-item-box" >
+<view class="detail-item-label">姓名：</view>
+<view class="detail-item-text">{{detailList.xingming}}</view>
+</view>
+<view class="detail-item-box" >
+<view class="detail-item-label">班级：</view>
+<view class="detail-item-text">{{detailList.banji}}</view>
+</view>
+<view class="detail-item-box" >
+<view class="detail-item-label">请假日期：</view>
+<view class="detail-item-text">{{detailList.qingjiariqi}}</view>
+</view>
+<view class="detail-item-box" >
+<view class="detail-item-label">请假课程：</view>
+<view class="detail-item-text">{{detailList.qingjiakecheng}}</view>
+</view>
+<view class="detail-item-box" >
+<view class="detail-item-label">请假原因：</view>
+<view class="detail-item-text">{{detailList.qingjiayuanyin}}</view>
+</view>
+
+
+
+
+<view  class="detail-item-box">
+<view class="detail-item-label">审核状态：</view>
+<view wx:if="{{detailList.sfsh=='是'}}" class="text" class="detail-item-text">通过</view>
+<view wx:if="{{detailList.sfsh=='否'}}" class="text" class="detail-item-text">不通过</view>
+<view wx:if="{{detailList.sfsh=='待审核'}}" class="text" class="detail-item-text">待审核</view>
+</view>
+<view class="detail-item-box">
+<view class="detail-item-label">回复内容</view>
+<view class="detail-item-text">{{detailList.shhf}}</view>
+</view>
+
+
+
+
+
+
+
+
+
+</view>
+
+
+
+
+
+
+
+
+<view class="operate-box">
+
+
+    
+
+
+</view>
+
+</view>
+</view>

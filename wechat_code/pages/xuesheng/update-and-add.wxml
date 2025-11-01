@@ -1,0 +1,114 @@
+
+<view class="update-container">
+ <view class="content">
+     <view class="form-box">
+    <view class="item-box">
+        <view class="item-label">学号</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.xuehao==true}}"  placeholder="学号" model:value="{{xuehao}}" />
+    </view>
+
+    <view class="item-box">
+        <view class="item-label">密码</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.mima==true}}"  placeholder="密码" model:value="{{mima}}" />
+    </view>
+
+    <view class="item-box">
+        <view class="item-label">姓名</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.xingming==true}}"  placeholder="姓名" model:value="{{xingming}}" />
+    </view>
+
+<view class="item-box"    bindtap="uploadtouxiang">
+    <view   class="item-label">头像</view>
+    <image  src="{{touxiangPath?touxiangPath:imgIcon}}" mode="aspectFill"  class="item-img"></image>
+</view>
+<view class="item-box">
+    <view class="item-label" >性别</view>
+    <picker   class="down-item-picker"     bindchange="xingbieChange" value="{{xingbieIndex}}"  range="{{xingbieList}}">
+                <view class="down-item-picker-text">
+                    {{xingbieIndex||xingbieIndex==0?xingbieList[xingbieIndex]:"请选择性别"}}
+                </view>
+    </picker>
+</view>
+    <view class="item-box">
+        <view class="item-label">联系电话</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.lianxidianhua==true}}"  placeholder="联系电话" model:value="{{lianxidianhua}}" />
+    </view>
+
+    <view class="item-box">
+        <view class="item-label">专业</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.zhuanye==true}}"  placeholder="专业" model:value="{{zhuanye}}" />
+    </view>
+
+    <view class="item-box">
+        <view class="item-label">班级</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.banji==true}}"  placeholder="班级" model:value="{{banji}}" />
+    </view>
+
+    <view class="item-box">
+        <view class="item-label">学校</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.xuexiao==true}}"  placeholder="学校" model:value="{{xuexiao}}" />
+    </view>
+
+     </view>
+
+
+     <view class="btn-box">
+
+
+
+  <button     class="submit-btn" bindtap="submit">提交</button>
+     </view>
+
+
+    </view>
+
+</view>

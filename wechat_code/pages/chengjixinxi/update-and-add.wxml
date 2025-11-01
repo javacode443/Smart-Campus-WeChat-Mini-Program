@@ -1,0 +1,89 @@
+
+<view class="update-container">
+ <view class="content">
+     <view class="form-box">
+<view class="item-box">
+    <view class="item-label" >学号</view>
+    <picker   class="down-item-picker"     bindchange="xuehaoChange" value="{{xuehaoIndex}}"  range="{{xuehaoList}}">
+                <view class="down-item-picker-text">
+                    {{xuehaoIndex||xuehaoIndex==0?xuehaoList[xuehaoIndex]:"请选择学号"}}
+                </view>
+    </picker>
+</view>
+    <view class="item-box">
+        <!-- 随 -->
+
+        <view class="item-label">姓名</view>
+        <input  class="item-input" type="text"   placeholder="姓名" model:value="{{xingming}}" />
+    </view>
+    <view class="item-box">
+        <!-- 随 -->
+
+        <view class="item-label">班级</view>
+        <input  class="item-input" type="text"   placeholder="班级" model:value="{{banji}}" />
+    </view>
+<view class="item-box">
+    <view class="item-label" >课程名称</view>
+    <picker   class="down-item-picker"     bindchange="kechengmingchengChange" value="{{kechengmingchengIndex}}"  range="{{kechengmingchengList}}">
+                <view class="down-item-picker-text">
+                    {{kechengmingchengIndex||kechengmingchengIndex==0?kechengmingchengList[kechengmingchengIndex]:"请选择课程名称"}}
+                </view>
+    </picker>
+</view>
+    <view class="item-box">
+        <view class="item-label">成绩</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.chengji==true}}"  placeholder="成绩" model:value="{{chengji}}" />
+    </view>
+
+    <view class="item-box">
+        <view class="item-label">教师工号</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.jiaoshigonghao==true}}"  placeholder="教师工号" model:value="{{jiaoshigonghao}}" />
+    </view>
+
+    <view class="item-box">
+        <view class="item-label">教师姓名</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.jiaoshixingming==true}}"  placeholder="教师姓名" model:value="{{jiaoshixingming}}" />
+    </view>
+
+    <view class="item-box"  >
+        <view class="item-label">发布日期</view>
+        <view class="down-item-picker"  bindtap="onfaburiqiTap">
+            <view class="down-item-picker-text">         {{faburiqi}}</view>
+        </view>
+    </view>
+    <com-date isShowPicker="{{showfaburiqi}}" bind:dateHandler="faburiqiTap"></com-date>
+     </view>
+
+
+     <view class="btn-box">
+
+
+
+  <button     class="submit-btn" bindtap="submit">提交</button>
+     </view>
+
+
+    </view>
+
+</view>

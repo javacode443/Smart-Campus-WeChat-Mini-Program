@@ -1,0 +1,126 @@
+<view class="detail-container">
+<view class="content"   bind:tap="authTap">
+
+
+<swiper indicator-dots="{{true}}" autoplay="{{true}}" interval="{{5000}}" class="swiper" vertical="{{false}}" interval="{{5000}}" duration="{{500}}"  indicator-color='#6484ff30'   indicator-active-color="#6484ff"   autoplay="{{true}}"  circular="{{true}}">
+<swiper-item class="swiper-item"  wx:for="{{picture}}"   wx:key="{{index}}">
+    <image src="{{baseURL+item}}" mode="aspectFit"   class="swiper-img"></image>
+    <view   wx:if="$conf.menu.flag"  class="swiper-title">{{item.title}}</view>
+</swiper-item>
+</swiper>
+
+
+
+
+
+
+
+
+
+
+<view class="detail-box">
+
+<view class="price-box">
+<view  wx:if="{{islike}}" class="iconfont icon-likefill1  storeUp"  bind:tap="cancelLikeTap"></view>
+<view wx:else="" class="iconfont   icon-likeline1 cancel-storeUp"   bind:tap="likeTap"></view>
+</view>
+
+<view class="detail-item-box" >
+<view class="detail-item-label">课程名称：</view>
+<view class="detail-item-text">{{detailList.kechengmingcheng}}</view>
+</view>
+<view class="detail-detail-img-box">
+<view class="detail-item-label">课程封面：</view>
+<image class="detail-detail-img-img" wx:if="{{detailList.kechengfengmian}}"  src="{{baseURL+picture[0]}}"></image>
+</view>
+<view class="detail-item-box" >
+<view class="detail-item-label">课程分类：</view>
+<view class="detail-item-text">{{detailList.kechengfenlei}}</view>
+</view>
+<view class="detail-item-box" >
+<view class="detail-item-label">上课时间：</view>
+<view class="detail-item-text">{{detailList.addtime}}</view>
+</view>
+    <!-- ${column.loginUser}, jiaoshigonghao,普-->
+<view class="detail-item-box" >
+<view class="detail-item-label">教师工号：</view>
+<view class="detail-item-text">{{detailList.jiaoshigonghao}}</view>
+</view>
+
+
+    <!-- ${column.loginUser}, jiaoshixingming,普-->
+<view class="detail-item-box" >
+<view class="detail-item-label">教师姓名：</view>
+<view class="detail-item-text">{{detailList.jiaoshixingming}}</view>
+</view>
+
+
+<view class="detail-item-box" >
+<view class="detail-item-label">发布时间：</view>
+<view class="detail-item-text">{{detailList.addtime}}</view>
+</view>
+    <!-- ${column.loginUser}, storeupnum,普-->
+<view class="detail-item-box" >
+<view class="detail-item-label">收藏数量：</view>
+<view class="detail-item-text">{{detailList.storeupnum}}</view>
+</view>
+
+
+<view class="detail-item-box" >
+<view class="detail-item-label">最近点击时间：</view>
+<view class="detail-item-text">{{detailList.addtime}}</view>
+</view>
+    <!-- ${column.loginUser}, kechengzhuangtai,下-->
+<view class="detail-item-box" >
+<view class="detail-item-label">课程状态：</view>
+<view class="detail-item-text">{{detailList.kechengzhuangtai}}</view>
+</view>
+
+
+
+
+
+<view class="video-box">
+<video  class="video-default" id="myVideo" src="{{baseURL+detailList.kechengshipin}}"></video>
+</view>
+
+<view class="detail-item-box">
+<view class="detail-item-label">课程简介</view>
+<view class="detail-item-text">{{detailList.kechengjianjie}}</view>
+</view>
+
+
+
+
+
+
+
+
+
+</view>
+
+
+
+
+
+
+
+
+<view class="operate-box">
+<button  class="common-btn"  wx:if="{{yixuankechengShow}}"
+     data-info="yixuankecheng,'','[1]','已选'" bind:tap="onAcrossTap" >
+选课
+</button>
+    <button  class="common-btn"  wx:if="{{!yixuankechengShow}}"
+             data-info="yixuankecheng,'','[1]','已选'" bind:tap="onAcrossTap" >
+        选课
+    </button>
+
+
+    
+
+
+</view>
+
+</view>
+</view>

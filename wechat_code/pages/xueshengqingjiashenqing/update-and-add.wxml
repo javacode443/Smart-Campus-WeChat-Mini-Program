@@ -1,0 +1,77 @@
+
+<view class="update-container">
+ <view class="content">
+     <view class="form-box">
+    <view class="item-box">
+        <view class="item-label">学号</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.xuehao==true}}"  placeholder="学号" model:value="{{xuehao}}" />
+    </view>
+
+    <view class="item-box">
+        <view class="item-label">姓名</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.xingming==true}}"  placeholder="姓名" model:value="{{xingming}}" />
+    </view>
+
+    <view class="item-box">
+        <view class="item-label">班级</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.banji==true}}"  placeholder="班级" model:value="{{banji}}" />
+    </view>
+
+    <view class="item-box">
+        <view class="item-label">请假日期</view>
+        <picker   class="down-item-picker"    mode="date" value="{{qingjiariqi}}"  bindchange="qingjiariqiChange" >
+            <view class="down-item-picker-text">  {{qingjiariqi}}</view>
+        </picker>
+    </view>
+
+<view class="item-box">
+    <view class="item-label" >请假课程</view>
+    <picker   class="down-item-picker"     bindchange="qingjiakechengChange" value="{{qingjiakechengIndex}}"  range="{{qingjiakechengList}}">
+                <view class="down-item-picker-text">
+                    {{qingjiakechengIndex||qingjiakechengIndex==0?qingjiakechengList[qingjiakechengIndex]:"请选择请假课程"}}
+                </view>
+    </picker>
+</view>
+<view class="item-box">
+    <view class="item-label" >请假原因</view>
+    <picker   class="down-item-picker"     bindchange="qingjiayuanyinChange" value="{{qingjiayuanyinIndex}}"  range="{{qingjiayuanyinList}}">
+                <view class="down-item-picker-text">
+                    {{qingjiayuanyinIndex||qingjiayuanyinIndex==0?qingjiayuanyinList[qingjiayuanyinIndex]:"请选择请假原因"}}
+                </view>
+    </picker>
+</view>
+     </view>
+
+
+     <view class="btn-box">
+
+
+
+  <button     class="submit-btn" bindtap="submit">提交</button>
+     </view>
+
+
+    </view>
+
+</view>

@@ -1,0 +1,80 @@
+
+<view class="update-container">
+ <view class="content">
+     <view class="form-box">
+    <view class="item-box">
+        <view class="item-label">课程名称</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.kechengmingcheng==true}}"  placeholder="课程名称" model:value="{{kechengmingcheng}}" />
+    </view>
+
+    <view class="item-box"  >
+        <view class="item-label">上课时间</view>
+        <view class="down-item-picker"  bindtap="onshangkeshijianTap">
+            <view class="down-item-picker-text">         {{shangkeshijian}}</view>
+        </view>
+    </view>
+    <com-date isShowPicker="{{showshangkeshijian}}" bind:dateHandler="shangkeshijianTap"></com-date>
+    <view class="item-box"  >
+        <view class="item-label">取消时间</view>
+        <view class="down-item-picker"  bindtap="onquxiaoshijianTap">
+            <view class="down-item-picker-text">         {{quxiaoshijian}}</view>
+        </view>
+    </view>
+    <com-date isShowPicker="{{showquxiaoshijian}}" bind:dateHandler="quxiaoshijianTap"></com-date>
+    <view class="item-box">
+        <view class="item-label">学号</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.xuehao==true}}"  placeholder="学号" model:value="{{xuehao}}" />
+    </view>
+
+    <view class="item-box">
+        <view class="item-label">姓名</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.xingming==true}}"  placeholder="姓名" model:value="{{xingming}}" />
+    </view>
+
+    <view class="item-box">
+        <view class="item-label">班级</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.banji==true}}"  placeholder="班级" model:value="{{banji}}" />
+    </view>
+
+     </view>
+
+
+     <view class="btn-box">
+
+
+
+  <button     class="submit-btn" bindtap="submit">提交</button>
+     </view>
+
+
+    </view>
+
+</view>
